@@ -5,7 +5,7 @@
 
 <!-- Typing Subtitle -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=680&lines=%E2%96%B6+System.boot(%22Cyberpunk_Code_Architect%22);;%E2%96%B6+Mastering+iOS+Internals+%26+ARM64+Reverse+Engineering;;%E2%96%B6+Architecting+Autonomous+Agent+Pipelines+%26+Local+AI;;%E2%96%B6+Turning+System+Exceptions+into+Executable+Solutions." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=680&lines=%E2%96%B6+System.boot(%22Cyberpunk_Code_Architect%22);;%E2%96%B6+Mastering+iOS+Internals+%26+ARM64+Reverse+Engineering;;%E2%96%B6+Architecting+Autonomous+Agent+Pipelines+%26+Local+AI;;%E2%96%B6+Obsidian+PKM+%E2%80%A2+Web+Clipping+%E2%80%A2+Knowledge+Automation;;%E2%96%B6+Turning+System+Exceptions+into+Executable+Solutions." alt="Typing SVG" />
 </p>
 
 <!-- Cyberpunk Status Bar -->
@@ -28,6 +28,7 @@
 ├── ENVIRONMENT: macOS Darwin (Apple Silicon M4) / iOS Kernel & User Space
 ├── SPECIALTY  : iOS Internals · Mach-O Runtime Injection · Reverse Engineering
 ├── AI ENGINE  : Autonomous Agent Workflows · Local DeepSeek/Ollama LLM Clusters
+├── PKM        : Obsidian Knowledge Graph · Web Clipping Pipeline · AI Distillation
 ├── PHILOSOPHY : "When code meets hardware, reality compiles."
 └── DIRECTORY  : https://hfly2019.github.io
 ```
@@ -53,6 +54,7 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" />
   <img src="https://img.shields.io/badge/Bash_%2F_Zsh-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
 </p>
 
@@ -62,6 +64,7 @@
   <img src="https://img.shields.io/badge/Ollama_%2F_Local_LLM-ff0055?style=for-the-badge&logo=ollama&logoColor=white" />
   <img src="https://img.shields.io/badge/DeepSeek_R1-7928ca?style=for-the-badge&logo=probot&logoColor=white" />
   <img src="https://img.shields.io/badge/Obsidian_PKM-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white" />
+  <img src="https://img.shields.io/badge/Mozilla_Readability-ff6b35?style=for-the-badge&logo=firefox&logoColor=white" />
 </p>
 
 </div>
@@ -73,10 +76,12 @@
 | Project | Description | Stack / Category |
 | :--- | :--- | :--- |
 | ⌚ **[BridgeFix](https://github.com/hfly2019/BridgeFix)** | Native runtime category patch resolving iOS 15 Bridge pairing crash with watchOS 9+. | `Objective-C` `WebKit` `arm64e` `TrollStore` |
-| 📋 **[Clipboard Auto-Append](https://github.com/hfly2019/obsidian-clipboard-auto-append)** | High-efficiency Obsidian plugin to automatically stream clipboard contents into vault notes. | `JavaScript` `Obsidian API` `Knowledge Capture` |
+| 🔄 **[Re-Clip Note](https://github.com/hfly2019/obsidian-re-clip-note)** | Obsidian plugin for in-place re-clipping & deep repair of web articles with Mozilla Readability reader mode, smart table conversion, and lazy-image de-obfuscation. | `JavaScript` `Obsidian API` `Mozilla Readability` |
+| 📋 **[Clipboard Auto-Append](https://github.com/hfly2019/obsidian-clipboard-auto-append)** | High-efficiency Obsidian plugin to automatically stream clipboard contents into vault notes without breaking focus. | `JavaScript` `Obsidian API` `Knowledge Capture` |
 | 🌐 **[hfly2019.github.io](https://github.com/hfly2019/hfly2019.github.io)** | Personal digital cyberdeck, reverse engineering research logs & technical archives. | `Jekyll` `Markdown` `Architecture` |
-| 🤖 **[Folo-Ollama](https://github.com/hfly2019/Folo-Ollama)** | Local offline LLM pipeline and autonomous assistant integrations. | `Python` `Ollama` `Local AI` |
-| 📚 **[Obsidian PKM Lab](https://github.com/hfly2019)** | High-density personal knowledge graph with automated AI distillation (Memos AI Sync). | `Knowledge Graph` `Automation` |
+| 🤖 **[Folo-Ollama](https://github.com/hfly2019/Folo-Ollama-Integration)** | Local offline LLM pipeline and autonomous assistant integrations. | `Python` `Ollama` `Local AI` |
+| 🕵️ **[fairplay-decrypt](https://github.com/hfly2019/fairplay-decrypt)** | Offline FairPlay App Store IPA decryption with independent key derivation. | `Reverse Engineering` `iOS` `Security` |
+| 🤖 **[nanoMuse](https://github.com/hfly2019/nanoMuse)** | Open-source personal agent across all devices — acts autonomously, remembers context, runs in the background. | `AI Agent` `Cross-Platform` `Local AI` |
 
 ---
 
