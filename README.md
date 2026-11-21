@@ -78,6 +78,7 @@
 | ⌚ **[BridgeFix](https://github.com/hfly2019/BridgeFix)** | Native runtime category patch resolving iOS 15 Bridge pairing crash with watchOS 9+. | `Objective-C` `WebKit` `arm64e` `TrollStore` |
 | 🔄 **[Re-Clip Note](https://github.com/hfly2019/obsidian-re-clip-note)** | Obsidian plugin for in-place re-clipping & deep repair of web articles with Mozilla Readability reader mode, smart table conversion, and lazy-image de-obfuscation. | `JavaScript` `Obsidian API` `Mozilla Readability` |
 | 📋 **[Clipboard Auto-Append](https://github.com/hfly2019/obsidian-clipboard-auto-append)** | High-efficiency Obsidian plugin to automatically stream clipboard contents into vault notes without breaking focus. | `JavaScript` `Obsidian API` `Knowledge Capture` |
+| 📦 **[Share Note with Assets](https://github.com/hfly2019/obsidian-share-note-with-assets)** | Seamlessly export & import Markdown notes with auto-aligned companion assets and Obsidian vault rules. | `TypeScript` `Obsidian API` `PKM Sharing` |
 | 🌐 **[hfly2019.github.io](https://github.com/hfly2019/hfly2019.github.io)** | Personal digital cyberdeck, reverse engineering research logs & technical archives. | `Jekyll` `Markdown` `Architecture` |
 | 🤖 **[Folo-Ollama](https://github.com/hfly2019/Folo-Ollama-Integration)** | Local offline LLM pipeline and autonomous assistant integrations. | `Python` `Ollama` `Local AI` |
 | 🕵️ **[fairplay-decrypt](https://github.com/hfly2019/fairplay-decrypt)** | Offline FairPlay App Store IPA decryption with independent key derivation. | `Reverse Engineering` `iOS` `Security` |
